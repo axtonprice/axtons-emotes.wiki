@@ -1,7 +1,8 @@
 <br>
-<img width="200" src="https://github.com/axtonprice/axtons-emotes/raw/main/.github/media/license.png">
+<img width="200" src="https://github.com/axtonprice/axtons-emotes/raw/main/.github/media/credits.png">
 <hr>
 
-This project is MIT licensed. View the license [here](https://github.com/axtonprice/axtons-emotes/blob/main/LICENSE).
+### Main Author
 
-MIT © axtonprice
+axtonprice ✨ <br>
+[Github](https://github.com/axtonprice/axtons-emotes) | [Discord](https://discord.gg/dP3MuBATGc) | ❤ [Sponsor Me](https://github.com/sponsors/axtonprice)
