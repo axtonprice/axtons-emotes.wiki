@@ -44,5 +44,3 @@ check-for-latest: true
 notify-on-update: true
 ```
 After updating the configuration, reload it with `/ae reload`.
-
-Default configurations for the emote commands are available on the GitHub. For more information, read the [Wiki](https://github.com/axtonprice/axtons-emotes/wiki).
