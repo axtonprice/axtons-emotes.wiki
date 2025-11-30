@@ -27,20 +27,20 @@
 
 This project supports over 10 languages. Below is a complete list of supported translations, usable in the `config.yml` file. When updating `config.yml`, use `/ae reload` to reload the configuration and apply changes. Unknown languages will be defaulted to English.
 
-| Name                 | Code |
-|----------------------|------|
-| English (Default)    | en   |
-| Spanish    | es   |
-| German    | de   |
-| Italian    | it   |
-| Dutch    | nl   |
-| French    | fr   |
-| Swedish    | sv   |
-| Polish    | pl   |
-| Punjabi    | pa   |
-| Chinese Simplified    | zh   |
-| Russian    | ru   |
-| Ukrainian    | uk   |
+| Name                 | Code  | File    |
+|----------------------|-------|---------|
+| English (Default)    | en    | en.yml  |
+| Spanish              | es    | es.yml  |
+| German               | de    | de.yml  |
+| Italian              | it    | it.yml  |
+| Dutch                | nl    | nl.yml  |
+| French               | fr    | fr.yml  |
+| Swedish              | sv    | sv.yml  |
+| Polish               | pl    | pl.yml  |
+| Punjabi              | pa    | pa.yml  |
+| Chinese Simplified   | zh    | zh.yml  |
+| Russian              | ru    | ru.yml  |
+| Ukrainian            | uk    | uk.yml  |
 
 ## Contributing
 
