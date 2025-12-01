@@ -58,7 +58,15 @@ Both `particle` and `sound` fields must correspond to valid Bukkit **enum consta
 * **Particle examples:** `CAMPFIRE_SIGNAL_SMOKE`, `COPPER_FIRE_FLAME`, `HEART`, `NONE`
 * **Sound examples:** `BLOCK_ANCIENT_DEBRIS_FALL`, `BLOCK_ANVIL_BREAK`, `ENTITY_CAT_PURR`, `ENTITY_CAT_HURT`
 
+Invalid particle/sound enums will default to the specified values in `config.yml`:
+
 > **Important:** Valid enums will depend on your Minecraft server version. Some particle/sound enums may not exist in older versions (and vice versa). Some particle/sounds may also require additional parameters, which is not currently supported.
+
+```yml
+default-effects:
+  particle: "CRIT"
+  sound: "ENTITY_ITEM_PICKUP"
+```
 
 * [Particle effects (SpigotMC Javadocs)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html#enum-constant-summary)
 * [Sound effects (SpigotMC Javadocs)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html#enum-constant-summary)
