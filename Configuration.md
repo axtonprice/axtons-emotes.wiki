@@ -53,7 +53,7 @@ commands:
 
 ## Sound & Particle Effects
 
-Both `particle` and `sound` fields must correspond to valid **enum constants** in Spigot:
+Both `particle` and `sound` fields must correspond to valid Bukkit **enum constants**:
 
 * **Particle examples:** `CAMPFIRE_SIGNAL_SMOKE`, `COPPER_FIRE_FLAME`, `HEART`, `NONE`
 * **Sound examples:** `BLOCK_ANCIENT_DEBRIS_FALL`, `BLOCK_ANVIL_BREAK`, `ENTITY_CAT_PURR`, `ENTITY_CAT_HURT`
