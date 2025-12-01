@@ -25,11 +25,7 @@
 
 ## Example Emotes
 
-Below are examples of correctly structured emote commands.
-
-### Expression Emote Example
-
-An **expression emote** is displayed to all online players.
+Below is an example of a correctly structured emote command.
 
 ```yml
 commands:
@@ -47,35 +43,11 @@ commands:
 **Explanation:**
 
 * `enabled`: `true` or `false` – whether the emote is active.
-* `type`: `"expression"` for solo emotes.
+* `type`: `expression`, or `shared`. Expression emotes are displayed to the whole server. Shared emotes are seen by the target player.
 * `messages.player`: Message shown to the player executing the emote.
-* `messages.target`: Message shown to targeted player.
+* `messages.target`: Message shown to targeted player (Shared emotes only).
 * `effects.particle`: Particle effect to play (use a valid `Particle` enum).
 * `effects.sound`: Sound effect to play (use a valid `Sound` enum).
-
----
-
-### Shared Emote Example
-
-A **shared emote** is performed between two players:
-
-```yml
-  hug:
-    enabled: true
-    type: "shared"
-    messages:
-      player: "&cYou hugged &l%target%&r&c!"
-      target: "&c&l%player%&r&c hugged you!"
-    effects:
-      particle: "HEART"
-      sound: "ENTITY_CAT_PURR"
-```
-
-**Explanation:**
-
-* `type`: `"shared"` – requires a target player to interact with.
-* `%player%` and `%target%` placeholders are automatically replaced with player names.
-* `effects` work the same as in expression emotes.
 
 ---
 
