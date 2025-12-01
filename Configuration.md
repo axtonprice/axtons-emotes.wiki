@@ -29,7 +29,7 @@ Below are examples of correctly structured emote commands.
 
 ### Expression Emote Example
 
-An **expression emote** is displayed only to the player and optionally to nearby players, without requiring interaction with another player:
+An **expression emote** is displayed to all online players.
 
 ```yml
 commands:
