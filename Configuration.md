@@ -58,9 +58,7 @@ Both `particle` and `sound` fields must correspond to valid Bukkit **enum consta
 * **Particle examples:** `CAMPFIRE_SIGNAL_SMOKE`, `COPPER_FIRE_FLAME`, `HEART`, `NONE`
 * **Sound examples:** `BLOCK_ANCIENT_DEBRIS_FALL`, `BLOCK_ANVIL_BREAK`, `ENTITY_CAT_PURR`, `ENTITY_CAT_HURT`
 
-> **Important:** Availability depends on your Minecraft server version. Some enums may not exist in older versions (and vice versa). 
-
-> Some particle/sounds may also require additional parameters, which is not currently supported by AxtonsEmotes.
+> **Important:** Availability depends on your Minecraft server version. Some enums may not exist in older versions (and vice versa). Some particle/sounds may also require additional parameters, which is not currently supported.
 
 * [Particle effects (SpigotMC Javadocs)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html#enum-constant-summary)
 * [Sound effects (SpigotMC Javadocs)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html#enum-constant-summary)
