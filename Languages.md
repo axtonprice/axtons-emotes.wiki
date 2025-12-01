@@ -44,4 +44,4 @@ This project supports over 10 languages. Below is a complete list of supported t
 
 ## Contributing
 
-It is expected that some translations will not be accurate! If you know of any inaccuracies, please [open a new issue](https://github.com/axtonprice/axtons-emotes/issues).
+It is expected that some translations will not be accurate! If you know of any inaccuracies, please [open a new docs issue here](https://github.com/axtonprice/axtons-emotes/issues/new?template=enhancement.md&title=[Docs]%20Inaccurate%20language&labels=documentation).
