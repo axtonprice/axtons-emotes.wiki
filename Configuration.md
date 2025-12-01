@@ -25,7 +25,7 @@
 
 ## Example Emotes
 
-Below are examples of correctly structured emote commands for your plugin.
+Below are examples of correctly structured emote commands.
 
 ### Expression Emote Example
 
