@@ -46,8 +46,8 @@ commands:
 * `type`: `expression`, or `shared`. Expression emotes are displayed to the whole server, shared emotes are between two players.
 * `messages.player`: Message shown to the player executing the emote.
 * `messages.target`: Message shown to targeted player, or all players if it's an expression emote.
-* `effects.particle`: Particle effect to play (use a valid `Particle` enum) for both players (only to the sender if it's an expression emote)
-* `effects.sound`: Sound effect to play (use a valid `Sound` enum) for both players (only to the sender if it's an expression emote)
+* `effects.particle`: Particle effect to play (use a valid `Particle` enum) for both players (only played to the sender if it's an expression emote)
+* `effects.sound`: Sound effect to play (use a valid `Sound` enum) for both players (only played to the sender if it's an expression emote)
 
 ---
 
