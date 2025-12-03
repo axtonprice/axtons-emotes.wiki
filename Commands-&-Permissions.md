@@ -37,6 +37,7 @@ Below is a list of all plugin commands, along with their corresponding permissio
 | `/ae toggledebug`   | Toggle debug mode to show detailed plugin execution logs.                                  | `axtonsemotes.admin.toggledebug`   | Operator      |
 | `/ae togglemetrics` | Enable or disable BStats anonymous metrics tracking.                                       | `axtonsemotes.admin.togglemetrics` | Operator      |
 | `/ae resetlang`     | Reset language files to the plugin defaults.                                               | `axtonsemotes.admin.resetlang`     | Operator      |
+| `/ae resetemotes`     | Resets emote.yml configuration to the plugin defaults.                                               | `axtonsemotes.admin.resetemotes`     | Operator      |
 | `/ae help`          | Provides a link to the plugin documentation.                                               | `axtonsemotes.admin.help`          | Operator      |
 |               | Notify administrators of plugin updates when they join the server.                         | `axtonsemotes.admin.updatenotify`  | Operator      |
 |              | Allows players to use `/emotes` even if disabled in the config.                            | `axtonsemotes.admin.list-override` | Operator      |
@@ -70,6 +71,8 @@ permissions:
   axtonsemotes.admin.togglemetrics:
     default: op
   axtonsemotes.admin.resetlang:
+    default: op
+  axtonsemotes.admin.resetemotes:
     default: op
   axtonsemotes.admin.help:
     default: op
